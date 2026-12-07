@@ -1,0 +1,24 @@
+name: Validate Blek patch
+
+on:
+  push:
+    branches: [validation/blek-build]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5.7.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: ./gradlew :patches:compileKotlin --no-daemon --console=plain
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
