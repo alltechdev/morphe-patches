@@ -1,3 +1,9 @@
+## [1.23.3](https://github.com/alltechdev/morphe-patches/compare/v1.23.2...v1.23.3) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* finalize fork release checksums after Android build ([54aeb32](https://github.com/alltechdev/morphe-patches/commit/54aeb32149fc716edf716580251957324ef84e66))
+
 ## [1.23.2](https://github.com/alltechdev/morphe-patches/compare/v1.23.1...v1.23.2) (2026-12-07)
 
 ### 🐛 Bug Fixes
