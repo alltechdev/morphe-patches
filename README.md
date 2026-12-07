@@ -2,15 +2,15 @@
 <img src="patches-bundle.png" width="190">
 </p>
 
-# 👋🧩 Doom's Morphe Patches
+# 👋🧩 Alltechdev Morphe Patches
 <p align="center">
 
-![GitHub Release](https://img.shields.io/github/v/release/rushiranpise/morphe-patches?style=for-the-badge)
-![License](https://img.shields.io/github/license/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Forks](https://img.shields.io/github/forks/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Issues](https://img.shields.io/github/issues/rushiranpise/morphe-patches?style=for-the-badge)
-![Active GitHub Discussions](https://img.shields.io/github/discussions-search/rushiranpise/morphe-patches?query=is%3Aopen&style=for-the-badge&label=active%20discussions)
+![GitHub Release](https://img.shields.io/github/v/release/alltechdev/morphe-patches?style=for-the-badge)
+![License](https://img.shields.io/github/license/alltechdev/morphe-patches?style=for-the-badge)
+![GitHub Stars](https://img.shields.io/github/stars/alltechdev/morphe-patches?style=for-the-badge)
+![GitHub Forks](https://img.shields.io/github/forks/alltechdev/morphe-patches?style=for-the-badge)
+![GitHub Issues](https://img.shields.io/github/issues/alltechdev/morphe-patches?style=for-the-badge)
+![Active GitHub Discussions](https://img.shields.io/github/discussions-search/alltechdev/morphe-patches?query=is%3Aopen&style=for-the-badge&label=active%20discussions)
 
 </p>
 <br/>
@@ -19,7 +19,7 @@
 >
 > *Just some patches I make in my free time, with a little(most :p) help from AI.*
 >
-> Patch requests are always welcome, **but please read the [new announcement](https://github.com/rushiranpise/morphe-patches/discussions/71) before opening an issue!**
+> Patch requests are always welcome, **but please read the [new announcement](https://github.com/alltechdev/morphe-patches/discussions/71) before opening an issue!**
 >
 > If you find this project useful and want to help support its development, consider [donating](#donate). :pray:
 
@@ -59,10 +59,10 @@ Open an issue — I might get to it when I'm bored.
 
 Useful links:
 
-- [Bug report](https://github.com/rushiranpise/morphe-patches/issues/new?template=bug_report.yml)
-- [Patch broken after app update](https://github.com/rushiranpise/morphe-patches/issues/new?template=patch_broken_after_update.yml)
-- [Enhancement request](https://github.com/rushiranpise/morphe-patches/issues/new?template=enhancement_request.yml)
-- [App request discussion](https://github.com/rushiranpise/morphe-patches/discussions/new?category=app-requests)
+- [Bug report](https://github.com/alltechdev/morphe-patches/issues/new?template=bug_report.yml)
+- [Patch broken after app update](https://github.com/alltechdev/morphe-patches/issues/new?template=patch_broken_after_update.yml)
+- [Enhancement request](https://github.com/alltechdev/morphe-patches/issues/new?template=enhancement_request.yml)
+- [App request discussion](https://github.com/alltechdev/morphe-patches/discussions/new?category=app-requests)
 
 Before requesting a patch:
 
@@ -73,9 +73,9 @@ Before requesting a patch:
 
 ## How to use these patches
 
-Click here to add these patches to Morphe: https://morphe.software/add-source?github=rushiranpise/morphe-patches
+Click here to add these patches to Morphe: https://morphe.software/add-source?github=alltechdev/morphe-patches
 
-Or manually add this repository URL as a patch source in Morphe: https://github.com/rushiranpise/morphe-patches
+Or manually add this repository URL as a patch source in Morphe: https://github.com/alltechdev/morphe-patches
 
 The latest generated patch source release and channel are shown at the top of the [patches list](#-patches-list).
 

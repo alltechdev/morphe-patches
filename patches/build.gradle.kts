@@ -2,12 +2,12 @@ group = "app.rushiranpise.morphe-patches"
 
 patches {
     about {
-        name = "Doom's Morphe Patches"
-        description = "New mask, same task. All patches answer to Doom."
-        source = "https://github.com/rushiranpise/morphe-patches"
-        author = "rushiranpise"
-        contact = "https://github.com/rushiranpise"
-        website = "https://morphe.software/add-source?github=rushiranpise/morphe-patches"
+        name = "Alltechdev Morphe Patches"
+        description = "Morphe patches with the Blek unsupported-version fix."
+        source = "https://github.com/alltechdev/morphe-patches"
+        author = "alltechdev"
+        contact = "https://github.com/alltechdev"
+        website = "https://morphe.software/add-source?github=alltechdev/morphe-patches"
         license = "GPLv3"
     }
 }
