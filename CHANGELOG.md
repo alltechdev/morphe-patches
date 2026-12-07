@@ -1,3 +1,9 @@
+## [1.23.2](https://github.com/alltechdev/morphe-patches/compare/v1.23.1...v1.23.2) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* **Blek:** bypass unsupported version dialog ([321161b](https://github.com/alltechdev/morphe-patches/commit/321161b5e7dd19ef1aa92de9be608e3a48756b30))
+
 ## [1.23.1](https://github.com/rushiranpise/morphe-patches/compare/v1.23.0...v1.23.1) (2026-10-28)
 
 ### 🐛 Bug Fixes
